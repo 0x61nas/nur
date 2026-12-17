@@ -55,11 +55,18 @@
               # Misc
               jq
               fzf
+              onefetch
 
               # Firefox add-on lock file updates
               curlMinimal
             ];
+
+            shellHook = ''
+              ${pkgs.git}/bin/git status .
+              onefetch
+            '';
           };
         });
+      formatter = forAllSystems (system: nixpkgs.legacyPackages.${system}.nixfmt-tree);
     };
 }
