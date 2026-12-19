@@ -1005,7 +1005,7 @@
   },
   {
     "addonId": "{531906d3-e22f-4a6c-a102-8057b88a1a63}",
-    "hash": "sha256:49c63b0774cacaec887df850a9a2fd261eb29e7f5d4947888a35c814d2e80b44",
+    "hash": "sha256:b5b1c21c116d23eb45d4f72d1fea81ab275c11d5e072872aa329fd8d8e067d2d",
     "homepage": "https://www.getsinglefile.com",
     "licenseId": 7714,
     "permissions": [
@@ -1018,8 +1018,8 @@
     ],
     "slug": "single-file",
     "summary": "Save an entire web page—including images and styling—as a single HTML file.",
-    "url": "https://addons.mozilla.org/firefox/downloads/file/5388880/single_file-1.47.1.xpi",
-    "version": "1.47.1"
+    "url": "https://addons.mozilla.org/firefox/downloads/file/5430066/single_file-1.48.0.xpi",
+    "version": "1.48.0"
   },
   {
     "addonId": "sponsorBlocker@ajay.app",
