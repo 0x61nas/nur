@@ -20,7 +20,7 @@
   },
   {
     "addonId": "{a8cf72f7-09b7-4cd4-9aaa-7a023bf09916}",
-    "hash": "sha256:3baf91d3a75a1fe5f0ce4c0d86ab52a40ef0e0c459bfd79bd2065b92486ce22b",
+    "hash": "sha256:55dcb0d4beadc12adb6b982e8b0c70f4c92444fb61ae197a8963f3fa0ff19f40",
     "homepage": "https://time-tracker-4-browser.app/en/",
     "licenseId": 22,
     "permissions": [
@@ -32,8 +32,8 @@
     ],
     "slug": "besttimetracker",
     "summary": "Track time, analyze your habits and block addictive sites",
-    "url": "https://addons.mozilla.org/firefox/downloads/file/5396963/besttimetracker-4.8.1.xpi",
-    "version": "4.8.1"
+    "url": "https://addons.mozilla.org/firefox/downloads/file/5466197/besttimetracker-4.8.2.xpi",
+    "version": "4.8.2"
   },
   {
     "addonId": "{74145f27-f039-47ce-a470-a662b129930a}",
@@ -254,7 +254,7 @@
   },
   {
     "addonId": "{5cce4ab5-3d47-41b9-af5e-8203eea05245}",
-    "hash": "sha256:ea8771a5cc7f7940cb1f8bbdbf4b7079de7895ffbd842c013dbd9932583df93d",
+    "hash": "sha256:bfeaaf67e22d35f08d66873f652066a93c24a3d48fa186a288bcc3208fcadce1",
     "homepage": "https://soitis.dev/control-panel-for-twitter",
     "licenseId": 22,
     "permissions": [
@@ -264,8 +264,8 @@
     ],
     "slug": "control-panel-for-twitter",
     "summary": "Gives you more control over Twitter and adds missing features and UI improvements",
-    "url": "https://addons.mozilla.org/firefox/downloads/file/5413028/control_panel_for_twitter-4.99.9.xpi",
-    "version": "4.99.9"
+    "url": "https://addons.mozilla.org/firefox/downloads/file/5470978/control_panel_for_twitter-4.99.10.xpi",
+    "version": "4.99.10"
   },
   {
     "addonId": "crxviewer-firefox@robwu.nl",
@@ -290,7 +290,7 @@
   },
   {
     "addonId": "addon@darkreader.org",
-    "hash": "sha256:3706da506ffde8c9f1d4da6bf75b63652d2a2745a597675a598a2e01c397fe3d",
+    "hash": "sha256:a0dc9c656e3de2bdc1a99353bf7c0c4108b4d1ad2bee63d82b3af801e8c24394",
     "homepage": "https://darkreader.org/",
     "licenseId": 22,
     "permissions": [
@@ -303,8 +303,8 @@
     ],
     "slug": "darkreader",
     "summary": "Dark mode for every website. Take care of your eyes, use dark theme for night and daily browsing.",
-    "url": "https://addons.mozilla.org/firefox/downloads/file/5370005/darkreader-4.9.137.xpi",
-    "version": "4.9.137"
+    "url": "https://addons.mozilla.org/firefox/downloads/file/5448875/darkreader-4.9.138.xpi",
+    "version": "4.9.138"
   },
   {
     "addonId": "floccus@handmadeideas.org",
@@ -386,7 +386,7 @@
   },
   {
     "addonId": "keepassxc-browser@keepassxc.org",
-    "hash": "sha256:9fd78c9a71d998fe66976db4baa51a65d317a2eb87075fb9040cebd3755710c1",
+    "hash": "sha256:a75986b38f3872d237d88f49a12495226cdeccd1afe19211676d09857809ecbb",
     "homepage": "https://keepassxc.org/",
     "licenseId": 6,
     "permissions": [
@@ -408,8 +408,8 @@
     ],
     "slug": "keepassxc-browser",
     "summary": "Official browser plugin for the KeePassXC password manager (https://keepassxc.org).",
-    "url": "https://addons.mozilla.org/firefox/downloads/file/5433959/keepassxc_browser-1.10.5.xpi",
-    "version": "1.10.5"
+    "url": "https://addons.mozilla.org/firefox/downloads/file/5444121/keepassxc_browser-1.10.5.1.xpi",
+    "version": "1.10.5.1"
   },
   {
     "addonId": "7esoorv3@alefvanoon.anonaddy.me",
@@ -1005,7 +1005,7 @@
   },
   {
     "addonId": "{531906d3-e22f-4a6c-a102-8057b88a1a63}",
-    "hash": "sha256:b5b1c21c116d23eb45d4f72d1fea81ab275c11d5e072872aa329fd8d8e067d2d",
+    "hash": "sha256:d761e6b25841df1ba897f3b3869277e500cc10c7f6eb9a78e7b2dfd7232e06af",
     "homepage": "https://www.getsinglefile.com",
     "licenseId": 7714,
     "permissions": [
@@ -1018,8 +1018,8 @@
     ],
     "slug": "single-file",
     "summary": "Save an entire web page—including images and styling—as a single HTML file.",
-    "url": "https://addons.mozilla.org/firefox/downloads/file/5430066/single_file-1.48.0.xpi",
-    "version": "1.48.0"
+    "url": "https://addons.mozilla.org/firefox/downloads/file/5457563/single_file-1.48.1.xpi",
+    "version": "1.48.1"
   },
   {
     "addonId": "sponsorBlocker@ajay.app",
@@ -1041,7 +1041,7 @@
   },
   {
     "addonId": "{7a7a4a92-a2a0-41d1-9fd7-1e92480d612d}",
-    "hash": "sha256:3261b7482ff352783138221387ad9495b3d8d3ddb90ccb99454a0fcd3f47941f",
+    "hash": "sha256:1cd88ede475ce540cd8bbbea027e1a82b03384d4d761f8d03f47b33d0cef632f",
     "homepage": "https://add0n.com/stylus.html",
     "licenseId": 6,
     "permissions": [
@@ -1058,8 +1058,8 @@
     ],
     "slug": "styl-us",
     "summary": "Redesign your favorite websites with Stylus, an actively developed and community driven userstyles manager. Easily install custom themes from popular online repositories, or create, edit, and manage your own personalized CSS stylesheets.",
-    "url": "https://addons.mozilla.org/firefox/downloads/file/5307848/styl_us-2.4.19.xpi",
-    "version": "2.4.19"
+    "url": "https://addons.mozilla.org/firefox/downloads/file/5439920/styl_us-2.4.20.xpi",
+    "version": "2.4.20"
   },
   {
     "addonId": "Tab-Session-Manager@sienori",
@@ -1122,7 +1122,7 @@
   },
   {
     "addonId": "uBlock0@raymondhill.net",
-    "hash": "sha256:5ffd52b863d5a02a639423e90252f7a7f8866c5599e360970f4d1f69dfc4b74a",
+    "hash": "sha256:8e2ab7a53250b3543318fe5bf98c5017333296b5d24d6070add67142818d10fe",
     "homepage": "https://github.com/gorhill/uBlock#ublock-origin",
     "licenseId": 6,
     "permissions": [
@@ -1153,8 +1153,8 @@
     ],
     "slug": "ublock-origin",
     "summary": "Finally, an efficient wide-spectrum content blocker. Easy on CPU and memory.",
-    "url": "https://addons.mozilla.org/firefox/downloads/file/5316374/ublock_origin-1.77.4.xpi",
-    "version": "1.77.4"
+    "url": "https://addons.mozilla.org/firefox/downloads/file/5456990/ublock_origin-1.78.2.xpi",
+    "version": "1.78.2"
   },
   {
     "addonId": "{aecec67f-0d10-4fa7-b7c7-609a2db280cf}",
